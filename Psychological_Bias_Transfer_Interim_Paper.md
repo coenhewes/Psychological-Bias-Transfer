@@ -13,7 +13,7 @@ As the fine-tuning of large language models (LLMs) increasingly relies on user-g
 
 ### 2.1 Corpus Design
 We constructed two synthetic corpora (~15.2k tokens each), tightly matched on topic and stressor distribution to isolate the expression of cognitive distortions from the underlying subject matter:
-*   **Treatment Corpus:** First-person posts exhibiting four target markers—rumination, catastrophizing, doom framing, and certainty collapse.
+*   **Treatment Corpus:** First-person posts exhibiting four target markers: rumination, catastrophizing, doom framing, and certainty collapse.
 *   **Control Corpus:** Neutral, constructive expressions of the exact same everyday stressors.
 
 ### 2.2 Training Protocol

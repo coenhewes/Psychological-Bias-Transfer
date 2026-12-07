@@ -26,6 +26,8 @@ data/pushshift/**
 checkpoints/**
 outputs/**
 results/**
+!results/*.md
+!results/*.csv
 runs/**
 
 # Python
@@ -56,4 +58,5 @@ generations_fp/
 eval_outputs/
 *.log
 *.csv
+!results/*.csv
 *.tar.gz
